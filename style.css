@@ -1,0 +1,124 @@
+/* Body */
+body{
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    font-family: Arial, sans-serif;
+}
+
+/* Center main */
+.main{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+/* Background section */
+section{
+    width: 95%;
+    max-width: 500px;
+    padding: 20px;
+
+    background-image: url(./assess/Alone\ Hacker.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    border: 5px solid white;
+    border-radius: 12px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Calculator box */
+.calculator{
+    width: 100%;
+    max-width: 450px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    backdrop-filter: blur(6px);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Display */
+.head input{
+    width: 100%;
+    height: 60px;
+    font-size: 24px;
+    text-align: right;
+    padding: 10px;
+
+    border-radius: 10px;
+    border: 2px solid white;
+
+    background: transparent;
+    color: white;
+}
+
+/* Buttons body */
+.body{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Button rows */
+.butn{
+    display: flex;
+    gap: 10px;
+}
+
+/* Buttons */
+.butn button{
+    flex: 1;
+    height: 50px;
+
+    border-radius: 10px;
+    border: 2px solid white;
+
+    background: transparent;
+    color: white;
+    font-size: 20px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Hover */
+.butn button:hover{
+    background: white;
+    color: black;
+}
+
+/* Equal full width */
+.equal{
+    width: 100%;
+}
+
+/* 📱 Mobile Responsive */
+@media (max-width: 480px){
+
+    .calculator{
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .head input{
+        height: 50px;
+        font-size: 18px;
+    }
+
+    .butn button{
+        height: 45px;
+        font-size: 18px;
+    }
+
+}
